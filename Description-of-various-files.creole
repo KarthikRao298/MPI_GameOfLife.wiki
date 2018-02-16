@@ -1,0 +1,10 @@
+# game.cpp ---------: Source code of Distributed memory version of Conway's Game of life
+# sequential.cpp ---------: Sequential implementation of Conway's Game of life
+# params_static.sh ----------: Script with the various parameters used to plot the speedup
+# static_sched_plots.pdf --: Speedup plots for strong scaling experiment
+# plot_static.sh -------: Script to plot the speedup of parallel game of life simulation
+# queue_sequential.sh ----------: Script to queue the sequential game of life simulation on cluster
+# queue_static.sh ------------: Script to queue the parallel game of life simulation on cluster
+# run_sequential.sh --------: Script to compile and execute the sequential game of life simulation
+# run_static.sh ----------: Script to execute the parallel version of game of life simulation
+# CommonHeader.h ---------: Header file with the various macros defined
